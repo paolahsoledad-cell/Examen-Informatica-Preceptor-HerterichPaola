@@ -3,13 +3,46 @@
 **Pregunta del caso:** ¿Qué estudiantes necesitan atención, qué acciones corresponden y cómo se lo comunicamos a las familias respetando la privacidad?
 
 ## Síntesis
-(Pegá acá el resultado de NotebookLM, ordenado y en tus palabras.)
+### Sintesis del Caso: Seguimiento de Ausentismo y Puntualidad en 2.º Año B
+
+#### 1\. ¿Qué estudiantes necesitan atención? (Criterios y Semaforización)
+
+El marco regulatorio establece que la asistencia y la puntualidad forman parte de los derechos y deberes fundamentales del modo de ser estudiante en la Escuela Secundaria. Para dar respuesta al incremento de faltas y llegadas tarde en los primeros 20 días hábiles, se categoriza la atención en tres niveles de riesgo:
+
+* **Nivel Verde (Asistencia Regular):** Estudiantes con asistencia constante, inasistencias justificadas esporádicas o retrasos menores a 15 minutos.
+* **Nivel Amarillo (Alerta Temprana / Riesgo Moderado):** Estudiantes que acumulan **3 a 5 inasistencias** o reiteradas llegadas tarde (las tardanzas superiores a 15 minutos computan media inasistencia). Requieren la intervención directa del preceptor/a para indagar causas y reforzar compromisos.
+* **Nivel Rojo (Atención Prioritaria / Riesgo Severo):** Estudiantes que alcanzan **6 o más inasistencias**, acumulan **10 inasistencias** en la nómina institucional o registran **3 o más faltas consecutivas sin justificación**. Demandan la alerta inmediata al Equipo Directivo y la convocatoria urgente a los adultos responsables.
+
+---
+
+#### 2\. ¿Qué acciones corresponden? (Marco Legal y Procedimiento Institucional)
+
+* **Rol de Preceptoría y Registro Continuo:** El preceptor/a debe confeccionar diariamente el Parte Diario, registrar el ingreso y las faltas, informar de inmediato las tardanzas/ausencias y notificar a los tutores a través del cuaderno de comunicaciones. Ante faltas reiteradas, debe alertar al Equipo Directivo para activar estrategias conjuntas con los equipos de orientación.
+* **Principio de Inclusión y Eliminación de la "Condición Libre":** Según la Ley de Educación Nacional N.º 26.206 y el Régimen Académico Marco (RAM) de Misiones, la educación es un derecho personal y social garantizado por el Estado. Desaparece la figura tradicional del "alumno libre" o la expulsión/exclusión por ausentismo. Independientemente del volumen de faltas acumuladas, **el estudiante debe continuar asistiendo a clases** y la escuela debe arbitrar tareas de revinculación, acompañamiento pedagógico y tutorías a contra turno para garantizar el aprendizaje.
+* **Corresponsabilidad Familiar y Convocatoria:** Los padres o tutores son agentes primarios con la obligación legal de asegurar la concurrencia periódica del estudiante a la escuela (Ley 26.206, Art. 129; Ley 26.061, Art. 7). Al alcanzarse las 10 inasistencias, la institución tiene el deber de citar al adulto responsable y labrar un **Acta de Compromiso Educativo**.
+* **Protección Integral de Derechos:** En caso de comprobarse que el ausentismo responde a factores de vulneración sociofamiliar (salud, trabajo infantil o abandono), el personal escolar debe activar el deber de comunicar ante los organismos locales de protección (Ley N.º 26.061, Arts. 9 .
+
+---
+
+#### 3\. ¿Cómo se lo comunicamos a las familias respetando la privacidad?
+
+La comunicación debe articularse mediante una **estrategia dual** que garantice la transparencia institucional sin incurrir en vulneraciones legales:
+
+* **Resguardo Normativo de la Intimidad y Datos Personales:**
+  * La **Ley N.º 25.326** de Protección de Datos Personales encomienda la aplicación del principio de *disociación de datos* (imposibilidad de asociar la información a una persona determinada) y exige estricta confidencialidad.
+  * La **Ley N.º 26.061** (Arts. 10 y 22) consagra el derecho a la vida privada e intimidad, prohibiendo expresamente la difusión o exposición pública de datos o imágenes que permitan identificar a niñas, niños y adolescentes cuando se pueda lesionar su dignidad o reputación.
+  * La **Ley N.º 26.206** (Art. 97) remarca que toda política de difusión de datos institucionales debe resguardar la identidad de los estudiantes para evitar cualquier forma de estigmatización.
+* **Implementación Operativa en la Escuela:**
+  1. **Instancia Colectiva (Reunión General de Familias de 2.º B):** Se presentan exclusivamente datos estadísticos y globales del curso (porcentajes de asistencia general y tardanzas). Se reitera el encuadre normativo del RAM, la tolerancia de 15 minutos, los plazos de 48 hs para presentar certificados médicos y la importancia de la puntualidad como compromiso educativo compartido. **Bajo ninguna circunstancia se exhiben nóminas, nombres ni situaciones individuales.**
+  2. **Instancia Individual y Confidencial (Entrevistas Reservadas):** La comunicación de situaciones particulares de ausentismo o tardanzas reincidentes (Niveles Amarillo y Rojo) se realiza por cuaderno de comunicaciones o citación formal en sobre cerrado. La entrevista se desarrolla en un espacio privado dentro de la institución entre el tutor, el preceptor/a y el Equipo Directivo, labrando el acta correspondiente de forma reservada
 
 ## Hallazgos clave
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
-1.
-2.
-3.
+1. VERIFICADO
+2. VERIFICADO
+3. VERIFICADO
 
 ## Ideas que voy a usar en el plan de acción
+PLAN DE ACIÓN:
+Módulo 1: Monitoreo, Semaforización y Alerta Temprana (Eje Preceptoría)Sistematización diaria de asistencia y puntualidad: El preceptor/a lleva el registro formal en el Parte Diario y planillas de seguimiento diario12. Las llegadas tarde con retraso no mayor a 15 minutos en la primera hora se computan como media falta ($1/2$)34.Matriz Operativa de Semaforización:Verde (0 a 2 faltas / asistencia regular): Registro y control preventivo habitual2.Amarillo (3 a 5 faltas o reincidencia de llegadas tarde): Constituye la alerta temprana5. El preceptor/a realiza un diálogo pedagógico individual con el estudiante, indaga los motivos de la inasistencia y emite la primera notificación a la familia vía cuaderno de comunicaciones2more_horiz.Rojo (6 o más faltas, acumulativo de 10 faltas o 3 ausencias consecutivas no notificadas): Se eleva el informe de alerta directa al Equipo Directivo y al Equipo de Orientación Escolar para convocar formalmente al adulto responsable4more_horiz.Módulo 2: Estrategia Pedagógica de Acompañamiento y Revinculación (Eje Institucional)Garantía de presencialidad y continuidad pedagógica: Conforme a la Ley de Educación Nacional N.º 26.206 y el Régimen Académico Marco (RAM), la asistencia es un deber escolar pero su incumplimiento jamás puede derivar en la exclusión, suspensión o pérdida de la escolaridad (eliminación de la tradicional condición de "alumno libre")7more_horiz.Dispositivos de apoyo a trayectorias discontinuas: Para aquellos estudiantes con inasistencias acumuladas, el equipo docente y de preceptoría debe diseñar planes de apoyo, guías de estudio graduadas y tutorías a contra turno para garantizar el aprendizaje y la recuperación de contenidos10more_horiz.Formalización de compromisos: Al alcanzar las 10 inasistencias (justificadas o no), la institución suscribe con los adultos responsables un Acta de Compromiso Educativo para acordar pautas de acompañamiento pedagógico4.Módulo 3: Comunicación Institucional Colectiva (Reunión General de Familias de 2.º B)Disociación estricta de datos personales: La reunión plenaria con todas las familias se realiza bajo el principio de disociación de datos (Ley N.º 25.326, Art. 2)13. Queda expresamente prohibido proyectar, leer o exponer nóminas con nombres, cantidad de faltas individuales o notas de estudiantes específicos14more_horiz.Enfoque pedagógico e informativo: Se presentan datos porcentuales consolidados del curso (ej. promedio global de inasistencias y tardanzas de 2.º B) para concientizar sobre el impacto de la impuntualidad en los procesos de aprendizaje17.Encuadre de corresponsabilidad familiar y reglas institucionales:Se recuerda la obligación legal de los padres/tutores de garantizar la concurrencia regular de sus hijos a la escuela (Ley 26.206, Art. 129)1819.Se fijan los consensos operativos: horario de ingreso (07:30 hs), margen de tolerancia de 15 minutos ($1/2$ falta) y el plazo máximo de 48 horas tras el regreso a clases para presentar certificados médicos o notas de justificación320.Módulo 4: Comunicación Individual Reservada y Confidencial (Entrevistas Focales)Convocatoria privada y fehaciente: Las familias de estudiantes ubicados en los Niveles Amarillo y Rojo son citadas mediante sobre cerrado o notificación individual fehaciente421.Entrevista de abordaje singular: Se lleva a cabo en un espacio privado del establecimiento escolar entre el tutor, el preceptor/a y un integrante del Equipo Directivo521.Resguardo del derecho a la intimidad y dignidad: En cumplimiento del marco normativo (Ley N.º 26.061, Arts. 10 y 22; Ley N.º 26.206, Art. 97), las causales particulares (problemas de salud, situaciones familiares o socioeconómicas) se tratan bajo estricto secreto profesional y reserva en el legajo del estudiante14more_horiz.Módulo 5: Articulación Intersectorial y Protección Integral de DerechosMecanismos de comunicación por vulneración de derechos: Si durante las entrevistas individuales se detecta que el ausentismo no obedece a decisiones del estudiante sino a factores de vulnerabilidad severa (salud no tratada, trabajo infantil, negligencia o maltrato), el equipo escolar activará el Deber de Comunicar ante el organismo local de protección de derechos de NNyA (Ley N.º 26.061, Art. 30; Ley N.º 26.206, Art. 82)2324.Módulo 6: Evaluación de Resultados y Seguimiento del PlanRevisión quincenal de indicadores: Preceptoría y Dirección evalúan el impacto de las citaciones y acuerdos firmados, monitoreando la reducción de reincidencias de llegadas tarde y la reinserción plena de los estudiantes en Nivel Rojo125.
